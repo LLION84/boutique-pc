@@ -1,0 +1,8 @@
+# Dépendances installées (générées par npm)
+node_modules/
+
+# Secrets : mots de passe, clés d'API (à ne JAMAIS publier)
+.env
+
+# Fichiers générés
+dist/
