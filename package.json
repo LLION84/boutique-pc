@@ -1,0 +1,21 @@
+{
+  "name": "boutique-pc",
+  "version": "1.0.0",
+  "description": "Site web de vente de PC déjà montés.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LLION84/boutique-pc.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/LLION84/boutique-pc/issues"
+  },
+  "homepage": "https://github.com/LLION84/boutique-pc#readme"
+}
